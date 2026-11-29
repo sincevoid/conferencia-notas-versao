@@ -1,5 +1,14 @@
 [
   {
+    "versao": "1.9.2",
+    "data": "2026-11-29",
+    "itens": [
+      "Nas Opções do suporte, dá para dar um nome a este computador, como PC da sala 3, para o suporte saber de qual PC veio um problema. É opcional e começa vazio; se ficar vazio, nenhum nome é mandado.",
+      "Os números de uso passam a levar também o que o computador tem (processador, memória, disco e tela), uma vez por versão, para o suporte entender quando um computador está lento ou a tela falha. Nunca vão número de série, nome do computador nem nada que diga de quem ele é.",
+      "A janela que aparece enquanto o programa se atualiza ficou nova, com as cores do programa: mostra a lista das etapas e marca cada uma com um visto quando termina, com a barra andando. Se a atualização parar no meio, a janela mostra em qual etapa parou e avisa que o programa continua na versão anterior, funcionando normalmente."
+    ]
+  },
+  {
     "versao": "1.9.1",
     "data": "2026-11-29",
     "itens": [
