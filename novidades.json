@@ -1,5 +1,13 @@
 [
   {
+    "versao": "1.9.1",
+    "data": "2026-11-29",
+    "itens": [
+      "Nas Opções do suporte, o bloco Atualização agora mostra em que versão você está e o que a atualização automática está fazendo: se achou uma versão nova, se ela está baixando ou já está pronta para instalar. O botão Buscar atualizações procura na hora, sem esperar, e o Atualizar por um arquivo ZIP continua para quando o suporte mandar a versão por WhatsApp ou pendrive. O programa não procura mais a atualização na pasta Downloads.",
+      "Antes de desligar os números de uso, o programa agora explica para que eles servem: é por eles que o suporte fica sabendo, sem você precisar avisar, quando uma conferência para no meio ou algo dá errado. Desligar continua possível, com Desligar mesmo assim."
+    ]
+  },
+  {
     "versao": "1.9.0",
     "data": "2026-11-28",
     "itens": [
