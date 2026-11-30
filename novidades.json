@@ -1,5 +1,13 @@
 [
   {
+    "versao": "1.9.4.1",
+    "data": "2026-11-30",
+    "itens": [
+      "O portal da NFS-e volta a ficar dentro do bloco \"Portal da NFS-e\" depois de entrar ou sair do modo de teste ou de recarregar a tela. Antes, depois disso ele abria como uma janela solta, separada do programa, até o programa ser fechado e aberto de novo.",
+      "Novo: clique com o botão direito numa nota para abrir o detalhe ou copiar o número, o CNPJ do fornecedor ou a chave de acesso, e num contrato para editar, copiar o número ou o CNPJ, ou remover. Nos campos de texto, o botão direito oferece Recortar, Copiar, Colar e Selecionar tudo; com um texto selecionado em outro lugar, Copiar. O menu do navegador, com Voltar e Recarregar, não aparece mais por engano."
+    ]
+  },
+  {
     "versao": "1.9.4",
     "data": "2026-11-30",
     "itens": [
