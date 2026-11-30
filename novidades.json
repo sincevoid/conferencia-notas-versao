@@ -1,5 +1,30 @@
 [
   {
+    "versao": "1.9.4",
+    "data": "2026-11-30",
+    "itens": [
+      "Troca de regras não apaga mais a conferência: quando as regras do programa mudam, a nota que não pode ser conferida de novo (por exemplo, porque já saiu do relatório) continua com a situação que tinha, em vez de virar Não conferida. Ela fica marcada como desatualizada (a planilha do mês avisa na coluna Não verificado, com a data das regras usadas) e não entra nas que pedem atenção só por isso. As notas que já tinham virado Não conferida por esse motivo voltam à situação de antes na primeira conferência feita depois da atualização.",
+      "Etiquetas nas notas: além da situação, cada nota pode ter etiquetas que contam o que a situação sozinha não mostra. São seis: Pedir exclusão (a nota está repetida porque um cadastro incompleto ficou no sistema), Estava no relatório (nota cancelada que tinha ateste), Número parecido (fora do relatório, mas há uma linha com número quase igual e o mesmo valor), Outra nota do fornecedor (chegou outra nota do mesmo fornecedor para uma divergente ou cancelada), Saiu do relatório e Desatualizada (conferida com regras anteriores). Elas aparecem embaixo da situação em Notas do mês, no detalhe da nota (parar o mouse ou clicar explica), no Início, na busca e no Laboratório; dá para filtrar por etiqueta em Notas do mês e no relatório personalizado, e as Estatísticas mostram quantas notas têm cada uma. Na planilha do mês, a coluna Etiquetas fica logo depois de Dia da nota. As etiquetas só informam: não mudam a situação nem as contagens.",
+      "Etiquetas explicadas na tela Regras: a nova parte 7 tem uma regra para cada etiqueta (regras 42 a 47), dizendo quando a nota recebe cada uma. As etiquetas que saem de uma conferência só (Pedir exclusão, Estava no relatório e Número parecido) têm exemplo, e o Ver a lógica abre o exemplo no Laboratório, que agora também mostra a etiqueta de cada nota. As que precisam de duas conferências (Outra nota do fornecedor, Saiu do relatório e Desatualizada) têm o botão Ver em duas conferências, que abre o caso pronto do Laboratório.",
+      "Liquidação como classificação da nota: além da situação e das etiquetas, cada nota mostra se já foi liquidada. Em Notas do mês, a coluna Liquidação aparece no fim, depois do Valor (Liquidada, Não liquidada ou Liquidação não determinada, com a explicação ao parar o mouse) e o filtro de liquidação fica ao lado dos de Situação e Etiqueta. Na nota cancelada ela não aparece, porque não há o que liquidar. A tela Regras explica as três na nova parte 8.",
+      "Etiquetas nos contratos: a lista de Contratos mostra, embaixo da situação, Notas pendentes (o contrato tem notas que pedem atenção), Dado errado (a planilha importada trouxe um dado que o programa não leu), Vence em até 60 dias e Repasse. No detalhe do contrato, cada etiqueta se explica ao parar o mouse ou clicar, e o botão Ver as notas abre a busca em todos os meses com o número do contrato. A tela Regras explica cada uma no fim da parte 7.",
+      "A lista de Notas do mês abre com as notas que pedem atenção em cima, começando pelas divergentes, e o Revisar passa pelas notas na mesma ordem em que a lista está.",
+      "As listas de notas e de contratos se ajustam ao tamanho da janela: quando falta espaço, uma coluna sai e o que ela dizia aparece embaixo de outra, sem precisar rolar a lista para o lado.",
+      "Numa janela estreita, os filtros de Notas do mês ficam dentro de \"Mais filtros\", que mostra quantos estão ligados, e a lista de notas aparece inteira mesmo com o texto grande.",
+      "O Início cabe inteiro na tela nos monitores grandes, e o bloco \"Pedem atenção\" mostra as situações que cabem, com o botão dizendo quantas ficaram de fora.",
+      "A barra do menu cabe em telas de notebook sem precisar rolar.",
+      "Os nomes ficaram iguais em todo o programa: quem emite a nota é sempre o fornecedor, e as notas que precisam de cuidado aparecem como \"pedem atenção\" na tela, nas planilhas e na apresentação.",
+      "No Início, o grupo das notas em que o programa não conseguiu decidir se chama \"Conferir à mão\", para não confundir com a situação \"Não conferida\".",
+      "Ao parar uma conferência pelo botão Parar, o programa diz \"Conferência parada\", e não mais \"interrompida\", e o dia do portal lido só em parte aparece como \"Lido em parte\".",
+      "As Estatísticas mostram as divergentes em vermelho, como no Início, e os números do período sem espaço vazio.",
+      "No tema escuro, a chave ligada ficou mais fácil de ver, e com \"Reduzir movimento\" ligado nas Configurações nada mais gira nem desliza na tela.",
+      "Em Notas do mês, as colunas ficaram na ordem Nota, Situação, Motivo, Fornecedor, Valor e Liquidação, com o motivo logo ao lado da situação.",
+      "Na lista de Contratos, a lixeira saiu de cada linha, para nenhum contrato ser apagado por um clique errado: para remover, abra o contrato e use \"Remover contrato\", no pé da janela, que continua pedindo confirmação. Com isso, as colunas Contrato e Fornecedor ficaram mais largas.",
+      "Numa janela estreita, os três passos do Conferir aparecem em faixas, um embaixo do outro, e cabem inteiros na tela.",
+      "Quando a janela fica estreita, a barra do menu se recolhe sozinha para sobrar espaço para a tela, e volta como estava quando a janela alarga de novo. A escolha de deixar a barra aberta ou recolhida continua guardada."
+    ]
+  },
+  {
     "versao": "1.9.3",
     "data": "2026-11-30",
     "itens": [
