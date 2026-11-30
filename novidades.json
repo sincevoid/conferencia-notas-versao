@@ -1,5 +1,13 @@
 [
   {
+    "versao": "1.9.3",
+    "data": "2026-11-30",
+    "itens": [
+      "Notas repetidas no relatório: quando o mesmo CNPJ e número aparecem mais de uma vez no Relatório-Geral (por exemplo, a nota fiscal e uma fatura da empresa com o mesmo número), o programa agora usa a data de emissão para achar a linha certa. Se só uma das linhas tem a data de emissão da nota, a nota é conferida normalmente com ela, e a outra linha aparece na sugestão. Se as duas têm a mesma data, ou nenhuma tem, a nota continua como Repetida no relatório, como antes. A regra 8 da tela Regras e o Laboratório têm exemplos dos dois casos.",
+      "Cadastro incompleto no relatório: quando a mesma nota aparece duas vezes no Relatório-Geral e uma delas está sem protocolo (Pendente de Ateste, cadastro incompleto), a nota continua como Repetida no relatório, e o motivo agora diz qual linha é o cadastro incompleto e pede para confirmar e pedir a exclusão dele. Depois da exclusão, a próxima conferência compara a nota normalmente."
+    ]
+  },
+  {
     "versao": "1.9.2",
     "data": "2026-11-29",
     "itens": [
