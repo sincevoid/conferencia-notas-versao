@@ -1,5 +1,12 @@
 [
   {
+    "versao": "2.0.0.1",
+    "data": "2026-12-01",
+    "itens": [
+      "Conferir um dia voltou a ler no portal só as notas desse dia. Antes, a conferência também abria a página de toda nota antiga que o programa conhecia só pela lista, e um dia de 3 notas virava uma fila de mais de mil."
+    ]
+  },
+  {
     "versao": "2.0.0",
     "data": "2026-12-01",
     "itens": [
