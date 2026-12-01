@@ -1,5 +1,17 @@
 [
   {
+    "versao": "2.0.0",
+    "data": "2026-12-01",
+    "itens": [
+      "Antes de baixar ou instalar uma versão nova, o programa confere se há espaço no disco. Se faltar, nada é baixado nem copiado, o programa continua como estava e mostra quanto espaço liberar; a atualização tenta de novo sozinha depois.",
+      "Antes de começar uma conferência, o programa confere se há espaço no disco para ela e para a cópia de segurança do histórico. Se faltar, a conferência nem começa e aparece quanto espaço liberar, em vez de parar no meio depois de toda a coleta.",
+      "O Relatório Liquidações não repete mais as NLs quando duas notas estão ligadas ao mesmo documento do sistema: cada NL sai uma vez, com o valor certo, e o relatório avisa na tela e na aba Filtros quais documentos estão nessa situação.",
+      "O histórico das conferências mudou para um banco novo, bem mais rápido: ler e conferir a exportação do ano caiu de uns 15 segundos para menos de 1 segundo.",
+      "Na primeira abertura desta versão, o programa pergunta uma vez se traz o histórico da versão anterior ou começa do zero. Escolha \"Trazer o histórico\" para manter tudo o que já foi conferido. Se o computador desligar no meio, nada se perde: o programa abre como estava e você pode tentar de novo.",
+      "Agora dá pra corrigir na tela os campos da nota, da linha do sistema e dos contratos. Cada campo mostra um lápis para editar e um cadeado para travar, o programa confere o formato do que foi digitado e guarda o histórico de cada mudança."
+    ]
+  },
+  {
     "versao": "1.9.4.1",
     "data": "2026-11-30",
     "itens": [
